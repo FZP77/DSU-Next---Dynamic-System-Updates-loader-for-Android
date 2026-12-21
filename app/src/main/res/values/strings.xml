@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DSU Next</string>
+    <string name="app_tagline">Dynamic System Loader</string>
+
+    <!-- Widget & QS Tile -->
+    <string name="qs_tile_label">DSU Status</string>
+    <string name="widget_name">DSU Next Status</string>
+    <string name="widget_description">Shows active DSU state, mode, and quick actions</string>
+    <string name="widget_status_unknown">No status yet</string>
+    <string name="widget_status_installed">DSU Installed</string>
+    <string name="widget_status_running">Running DSU</string>
+    <string name="widget_status_none">Host OS Active</string>
+    <string name="widget_tap_to_open">Tap to inspect or manage</string>
+    <string name="widget_action_open">Open</string>
+    <string name="widget_action_reboot">Reboot</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_install">Install</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_download">Download</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_install">DSU Installation</string>
+    <string name="notif_channel_install_desc">Shows live progress while preparing or installing a GSI</string>
+    <string name="notif_cancel">Cancel</string>
+    <string name="notif_preparing">Preparing GSI package…</string>
+    <string name="notif_installing">Installing Dynamic System…</string>
+    <string name="notif_completed">DSU installation ready</string>
+    <string name="notif_failed">DSU installation failed</string>
+
+    <!-- Home -->
+    <string name="hero_status_running">Running Dynamic System</string>
+    <string name="hero_status_installed">DSU Ready to Boot</string>
+    <string name="hero_status_none">Host System Active</string>
+    <string name="hero_status_unknown">Status Unavailable</string>
+    <string name="hero_sticky_enabled">Sticky Mode ON</string>
+    <string name="hero_sticky_disabled">One-Shot Boot</string>
+    <string name="btn_select_gsi">Select GSI Image</string>
+    <string name="btn_check_status">Refresh</string>
+    <string name="btn_reboot_dsu">Reboot to DSU</string>
+    <string name="btn_discard_dsu">Discard DSU</string>
+    <string name="btn_sticky_toggle">Sticky Mode</string>
+    <string name="btn_open_wizard">Setup Wizard</string>
+    <string name="label_active_mode">Operation Mode</string>
+    <string name="label_recent_history">Recent Installations</string>
+    <string name="empty_history">No installation records yet. Pick a GSI image to begin.</string>
+    <string name="label_free_space">Free /data Space</string>
+    <string name="label_bootloader">Bootloader</string>
+
+    <!-- Modes -->
+    <string name="mode_auto">Auto</string>
+    <string name="mode_root">Root</string>
+    <string name="mode_shizuku_root">Shizuku (Root)</string>
+    <string name="mode_shizuku_adb">Shizuku (ADB)</string>
+    <string name="mode_adb">ADB Script</string>
+    <string name="mode_desc_root">Full control via libsu &amp; built-in IDynamicSystemService installer (Android 11+).</string>
+    <string name="mode_desc_shizuku_root">Privileged Shizuku daemon running as UID 0; equivalent shell operations.</string>
+    <string name="mode_desc_shizuku_adb">Sets feature flag and launches system DSU installer without PC; log tracking needs READ_LOGS.</string>
+    <string name="mode_desc_adb">Prepares files and generates ready-to-copy ADB commands &amp; shell script.</string>
+
+    <!-- Install Config -->
+    <string name="install_title">Install Configuration</string>
+    <string name="section_source_file">Source Image</string>
+    <string name="btn_pick_file">Choose File (.img, .gz, .xz, .zip)</string>
+    <string name="btn_pick_folder">Working Folder (SAF)</string>
+    <string name="label_folder_unset">Not selected — required for extraction/ADB output</string>
+    <string name="section_inspector">Image Inspector</string>
+    <string name="section_compat">Compatibility Check</string>
+    <string name="section_sizing">Partition Sizing</string>
+    <string name="label_userdata_size">Userdata Size (GB)</string>
+    <string name="label_system_size">System Image Size</string>
+    <string name="label_system_override">Override system image size (advanced)</string>
+    <string name="warn_system_override">Wrong system size can cause partition allocation or verification failure.</string>
+    <string name="section_checksum">SHA-256 Verification</string>
+    <string name="hint_expected_sha256">Expected SHA-256 (optional)</string>
+    <string name="btn_verify_sha256">Verify SHA-256</string>
+    <string name="section_options">Installer Options</string>
+    <string name="opt_builtin_root">Use built-in Root installer (IDynamicSystemService)</string>
+    <string name="opt_builtin_root_sub">Streams via SharedMemory (Android 11+) with automatic abort &amp; cleanup on failure.</string>
+    <string name="opt_unmount_sd">Unmount SD card during install</string>
+    <string name="opt_unmount_sd_sub">Forces DSU allocation onto internal /data storage.</string>
+    <string name="opt_enable_flag">Enforce settings_dynamic_system flag</string>
+    <string name="opt_skip_storage_check">Skip free storage check (Developer)</string>
+    <string name="btn_start_install">Start Installation</string>
+    <string name="btn_prepare_adb">Prepare Files &amp; ADB Commands</string>
+    <string name="btn_save_profile">Save Profile</string>
+    <string name="section_profiles">Saved Profiles</string>
+
+    <!-- Progress -->
+    <string name="progress_title">Installation Progress</string>
+    <string name="progress_idle">No active installation job.</string>
+    <string name="btn_cancel_install">Cancel &amp; Clean Up</string>
+    <string name="btn_open_system_dsu">Open System DSU</string>
+    <string name="label_error_diagnosis">Error Diagnosis &amp; Solution</string>
+
+    <!-- Download -->
+    <string name="download_title">Download GSI</string>
+    <string name="tab_official">Official Google</string>
+    <string name="tab_community">Community</string>
+    <string name="badge_official">OFFICIAL</string>
+    <string name="badge_unofficial">UNOFFICIAL</string>
+    <string name="warn_unofficial">Unofficial community GSIs require an unlocked bootloader and cannot bypass AVB on locked devices.</string>
+    <string name="btn_refresh_feed">Refresh Feed</string>
+    <string name="btn_download">Download</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_use_installer">Use in Installer</string>
+
+    <!-- Logs -->
+    <string name="logs_title">Logs &amp; Diagnostics</string>
+    <string name="btn_export_zip">Export .zip</string>
+    <string name="btn_copy_logs">Copy</string>
+    <string name="btn_clear_logs">Clear</string>
+    <string name="hint_filter_logs">Filter logs…</string>
+    <string name="opt_full_logcat">Full logcat (Developer)</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings &amp; About</string>
+    <string name="section_appearance">Appearance &amp; Liquid Glass</string>
+    <string name="label_language">Language</string>
+    <string name="label_theme">Theme</string>
+    <string name="label_glass_quality">Liquid Glass Quality</string>
+    <string name="opt_reduce_motion">Reduce motion</string>
+    <string name="section_updates">App Updates</string>
+    <string name="label_update_url">Release Check URL</string>
+    <string name="btn_check_update">Check for Updates</string>
+    <string name="section_developer">Developer Options</string>
+    <string name="section_experimental">Experimental</string>
+    <string name="warn_experimental">Disabled by default. These features carry data-loss risk or are unverified on all devices.</string>
+    <string name="section_about">About &amp; Attributions</string>
+
+    <!-- Confirmations -->
+    <string name="dialog_confirm">Confirm</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_copy">Copy</string>
+    <string name="dialog_close">Close</string>
+    <string name="dialog_reboot_title">Reboot into DSU?</string>
+    <string name="dialog_reboot_msg">The device will restart into the installed Dynamic System. In one-shot mode, a normal reboot returns to your host OS.</string>
+    <string name="dialog_discard_title">Discard installed DSU?</string>
+    <string name="dialog_discard_msg">This permanently deletes the DSU system partition and its temporary userdata sandbox. Your host OS data stays untouched.</string>
+    <string name="dialog_sticky_title">Toggle Sticky Mode?</string>
+    <string name="dialog_sticky_msg">Sticky mode (gsi_tool enable) makes the device keep booting into DSU on every restart. To return to your original ROM: run gsi_tool disable or wipe DSU via ADB/Root/System notification.</string>
+</resources>

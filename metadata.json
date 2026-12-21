@@ -1,0 +1,6 @@
+{
+  "name": "DSU Next",
+  "description": "Dynamic System Updates (DSU) sideloader & inspector for Android 10+ with Root, Shizuku, and ADB modes and adaptive Liquid Glass UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DSU Next</string>
+    <string name="app_tagline">Dynamic System Loader</string>
+
+    <!-- Widget & QS Tile -->
+    <string name="qs_tile_label">Status DSU</string>
+    <string name="widget_name">Status DSU Next</string>
+    <string name="widget_description">Menampilkan status DSU aktif, mode, dan aksi cepat</string>
+    <string name="widget_status_unknown">Status belum tersedia</string>
+    <string name="widget_status_installed">DSU Terpasang</string>
+    <string name="widget_status_running">Menjalankan DSU</string>
+    <string name="widget_status_none">ROM Asli Aktif</string>
+    <string name="widget_tap_to_open">Ketuk untuk melihat atau kelola</string>
+    <string name="widget_action_open">Buka</string>
+    <string name="widget_action_reboot">Reboot</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_install">Pasang</string>
+    <string name="nav_progress">Progres</string>
+    <string name="nav_download">Unduh</string>
+    <string name="nav_logs">Log</string>
+    <string name="nav_settings">Setelan</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_install">Instalasi DSU</string>
+    <string name="notif_channel_install_desc">Menampilkan progres langsung saat menyiapkan atau memasang GSI</string>
+    <string name="notif_cancel">Batal</string>
+    <string name="notif_preparing">Menyiapkan paket GSI…</string>
+    <string name="notif_installing">Memasang Dynamic System…</string>
+    <string name="notif_completed">Instalasi DSU siap digunakan</string>
+    <string name="notif_failed">Instalasi DSU gagal</string>
+
+    <!-- Home -->
+    <string name="hero_status_running">Sedang Berjalan di DSU</string>
+    <string name="hero_status_installed">DSU Siap Boot</string>
+    <string name="hero_status_none">ROM Asli Aktif</string>
+    <string name="hero_status_unknown">Status Tidak Terbaca</string>
+    <string name="hero_sticky_enabled">Mode Sticky AKTIF</string>
+    <string name="hero_sticky_disabled">Boot Sekali Pakai</string>
+    <string name="btn_select_gsi">Pilih GSI</string>
+    <string name="btn_check_status">Segarkan</string>
+    <string name="btn_reboot_dsu">Reboot ke DSU</string>
+    <string name="btn_discard_dsu">Hapus DSU</string>
+    <string name="btn_sticky_toggle">Mode Sticky</string>
+    <string name="btn_open_wizard">Panduan Awal</string>
+    <string name="label_active_mode">Mode Operasi</string>
+    <string name="label_recent_history">Riwayat Instalasi</string>
+    <string name="empty_history">Belum ada riwayat instalasi. Pilih file GSI untuk memulai.</string>
+    <string name="label_free_space">Ruang Kosong /data</string>
+    <string name="label_bootloader">Bootloader</string>
+
+    <!-- Modes -->
+    <string name="mode_auto">Otomatis</string>
+    <string name="mode_root">Root</string>
+    <string name="mode_shizuku_root">Shizuku (Root)</string>
+    <string name="mode_shizuku_adb">Shizuku (ADB)</string>
+    <string name="mode_adb">Skrip ADB</string>
+    <string name="mode_desc_root">Kontrol penuh via libsu &amp; installer bawaan IDynamicSystemService (Android 11+).</string>
+    <string name="mode_desc_shizuku_root">Daemon Shizuku berjalan sebagai UID 0; kemampuan shell setara root.</string>
+    <string name="mode_desc_shizuku_adb">Aktifkan flag dan buka installer DSU sistem tanpa PC; pelacakan log butuh READ_LOGS.</string>
+    <string name="mode_desc_adb">Siapkan file dan buat perintah serta skrip ADB siap salin.</string>
+
+    <!-- Install Config -->
+    <string name="install_title">Konfigurasi Instalasi</string>
+    <string name="section_source_file">File Sumber</string>
+    <string name="btn_pick_file">Pilih File (.img, .gz, .xz, .zip)</string>
+    <string name="btn_pick_folder">Folder Kerja (SAF)</string>
+    <string name="label_folder_unset">Belum dipilih — dibutuhkan untuk ekstraksi/output ADB</string>
+    <string name="section_inspector">Inspektor Image</string>
+    <string name="section_compat">Cek Kompatibilitas</string>
+    <string name="section_sizing">Ukuran Partisi</string>
+    <string name="label_userdata_size">Ukuran Userdata (GB)</string>
+    <string name="label_system_size">Ukuran System Image</string>
+    <string name="label_system_override">Override ukuran system image (lanjutan)</string>
+    <string name="warn_system_override">Ukuran system yang salah dapat menyebabkan gagal alokasi atau verifikasi partisi.</string>
+    <string name="section_checksum">Verifikasi SHA-256</string>
+    <string name="hint_expected_sha256">SHA-256 yang diharapkan (opsional)</string>
+    <string name="btn_verify_sha256">Verifikasi SHA-256</string>
+    <string name="section_options">Opsi Installer</string>
+    <string name="opt_builtin_root">Gunakan installer bawaan Root (IDynamicSystemService)</string>
+    <string name="opt_builtin_root_sub">Stream lewat SharedMemory (Android 11+) dengan batal &amp; pembersihan otomatis bila gagal.</string>
+    <string name="opt_unmount_sd">Unmount kartu SD saat instalasi</string>
+    <string name="opt_unmount_sd_sub">Memaksa alokasi DSU di penyimpanan internal /data.</string>
+    <string name="opt_enable_flag">Aktifkan flag settings_dynamic_system</string>
+    <string name="opt_skip_storage_check">Lewati cek penyimpanan kosong (Developer)</string>
+    <string name="btn_start_install">Mulai Instalasi</string>
+    <string name="btn_prepare_adb">Siapkan File &amp; Perintah ADB</string>
+    <string name="btn_save_profile">Simpan Profil</string>
+    <string name="section_profiles">Profil Tersimpan</string>
+
+    <!-- Progress -->
+    <string name="progress_title">Progres Instalasi</string>
+    <string name="progress_idle">Tidak ada proses instalasi aktif.</string>
+    <string name="btn_cancel_install">Batalkan &amp; Bersihkan</string>
+    <string name="btn_open_system_dsu">Buka DSU Sistem</string>
+    <string name="label_error_diagnosis">Diagnosa Error &amp; Solusi</string>
+
+    <!-- Download -->
+    <string name="download_title">Unduh GSI</string>
+    <string name="tab_official">Resmi Google</string>
+    <string name="tab_community">Komunitas</string>
+    <string name="badge_official">RESMI</string>
+    <string name="badge_unofficial">TIDAK RESMI</string>
+    <string name="warn_unofficial">GSI komunitas tidak resmi membutuhkan bootloader terbuka dan tidak bisa melewati AVB pada bootloader terkunci.</string>
+    <string name="btn_refresh_feed">Segarkan Daftar</string>
+    <string name="btn_download">Unduh</string>
+    <string name="btn_pause">Jeda</string>
+    <string name="btn_resume">Lanjut</string>
+    <string name="btn_use_installer">Pakai di Installer</string>
+
+    <!-- Logs -->
+    <string name="logs_title">Log &amp; Diagnosa</string>
+    <string name="btn_export_zip">Ekspor .zip</string>
+    <string name="btn_copy_logs">Salin</string>
+    <string name="btn_clear_logs">Bersihkan</string>
+    <string name="hint_filter_logs">Saring log…</string>
+    <string name="opt_full_logcat">Full logcat (Developer)</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Pengaturan &amp; Tentang</string>
+    <string name="section_appearance">Tampilan &amp; Liquid Glass</string>
+    <string name="label_language">Bahasa</string>
+    <string name="label_theme">Tema</string>
+    <string name="label_glass_quality">Kualitas Liquid Glass</string>
+    <string name="opt_reduce_motion">Kurangi animasi</string>
+    <string name="section_updates">Pembaruan Aplikasi</string>
+    <string name="label_update_url">URL Cek Rilis</string>
+    <string name="btn_check_update">Cek Pembaruan</string>
+    <string name="section_developer">Opsi Developer</string>
+    <string name="section_experimental">Eksperimental</string>
+    <string name="warn_experimental">Nonaktif secara default. Fitur ini berisiko kehilangan data atau belum terbukti bekerja di semua perangkat.</string>
+    <string name="section_about">Tentang &amp; Atribusi</string>
+
+    <!-- Confirmations -->
+    <string name="dialog_confirm">Konfirmasi</string>
+    <string name="dialog_cancel">Batal</string>
+    <string name="dialog_copy">Salin</string>
+    <string name="dialog_close">Tutup</string>
+    <string name="dialog_reboot_title">Reboot ke DSU?</string>
+    <string name="dialog_reboot_msg">Perangkat akan restart ke Dynamic System yang terpasang. Pada mode sekali pakai, reboot biasa mengembalikan ke ROM asli.</string>
+    <string name="dialog_discard_title">Hapus DSU terpasang?</string>
+    <string name="dialog_discard_msg">Ini menghapus permanen partisi sistem DSU dan userdata sementaranya. Data ROM asli Anda tidak tersentuh.</string>
+    <string name="dialog_sticky_title">Ubah Mode Sticky?</string>
+    <string name="dialog_sticky_msg">Mode sticky (gsi_tool enable) membuat perangkat selalu boot ke DSU saat restart. Cara kembali ke ROM asli: jalankan gsi_tool disable atau hapus DSU lewat ADB/Root/notifikasi sistem.</string>
+</resources>
